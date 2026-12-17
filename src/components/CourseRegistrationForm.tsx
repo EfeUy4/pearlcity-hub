@@ -143,8 +143,7 @@ export default function CourseRegistrationForm() {
 			setIsSubmitting(true);
 
 			try {
-				const url = import.meta.env.VITE_REACT_APP_SERVER_URL;
-				const res = await fetch(`${url}/register-course`, {
+				const res = await fetch("/api/register-course", {
 					method: "POST",
 					headers: { "Content-Type": "application/json" },
 					body: JSON.stringify(formData),

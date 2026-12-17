@@ -80,8 +80,7 @@ const ContactForm: React.FC = () => {
 
 		setIsSubmitting(true);
 		try {
-			const url = import.meta.env.VITE_REACT_APP_SERVER_URL;
-			const res = await fetch(`${url}/contact-us`, {
+			const res = await fetch("/api/contact-us", {
 				method: "POST",
 				headers: { "Content-Type": "application/json" },
 				body: JSON.stringify(formData),

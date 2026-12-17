@@ -1,5 +1,12 @@
 # React + TypeScript + Vite
 
+## Form API
+
+The contact, course registration, and newsletter forms post to `/api/...` on
+the website's own domain. Vercel forwards those requests to Pearlcity Server
+using `vercel.json`; the frontend no longer needs `VITE_REACT_APP_SERVER_URL`.
+For local development, run Pearlcity Server on port 5000 before starting Vite.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:

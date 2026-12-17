@@ -26,8 +26,7 @@ export default function Newsletter() {
 		setLoading(true);
 
 		try {
-			const url = import.meta.env.VITE_REACT_APP_SERVER_URL;
-			const res = await fetch(`${url}/newsletter-sub`, {
+			const res = await fetch("/api/newsletter-sub", {
 				method: "POST",
 				headers: {
 					"Content-Type": "application/json",

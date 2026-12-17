@@ -1,5 +1,8 @@
 {
   "rewrites": [
+    { "source": "/api/register-course", "destination": "https://pearlcity-server.vercel.app/api/register-course" },
+    { "source": "/api/contact-us", "destination": "https://pearlcity-server.vercel.app/api/contact-us" },
+    { "source": "/api/newsletter-sub", "destination": "https://pearlcity-server.vercel.app/api/newsletter-sub" },
     { "source": "/(.*)", "destination": "/" }
   ]
 }
